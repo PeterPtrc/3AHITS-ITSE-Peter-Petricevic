@@ -80,10 +80,16 @@ date +%s > sec.txt
 ```sh
 #!/bin/bash
 
-start=$(cat time.txt)
+start=$(cat sec.txt)
 done=$(date +%s)
 
 zeit=$((done - start))
 
 echo "Vergangene Zeit: $zeit Sekunden"
+```
+
+- im Terminal:
+```sh
+bash time_start.sh
+bash time_stop.sh
 ```
