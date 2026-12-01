@@ -83,7 +83,7 @@ date +%s > sec.txt
 start=$(cat time.txt)
 done=$(date +%s)
 
-zeit=$((ende - start))
+zeit=$((done - start))
 
 echo "Vergangene Zeit: $zeit Sekunden"
 ```
